@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeWave</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="left-header">
+          <div class="brand">
+            <small>typing speed</small>
+            <i class="fa-solid fa-keyboard"></i>
+            <span>TypeWave</span>
+          </div>
+
+          <div class="nav-icons">
+            <i class="fa-solid fa-keyboard"></i>
+            <i class="fa-solid fa-crown"></i>
+            <i class="fa-solid fa-circle-info"></i>
+            <i class="fa-solid fa-gear"></i>
+          </div>
+        </div>
+
+        <div class="user-icons">
+          <i class="fa-solid fa-bell"></i>
+          <i class="fa-regular fa-user"></i>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <div class="panel" id="puncNumbers">
+          <span><i class="fa-solid fa-at"></i>punctuation</span>
+          <span><i class="fa-solid fa-hashtag"></i>numbers</span>
+        </div>
+
+        <div class="panel">
+          <span><i class="fa-solid fa-clock"></i>time</span>
+          <span class="active"><i class="fa-solid fa-font"></i>words</span>
+          <span><i class="fa-solid fa-quote-left"></i>quote</span>
+          <span><i class="fa-solid fa-mountain"></i>zen</span>
+          <span><i class="fa-solid fa-wrench"></i>custom</span>
+        </div>
+
+        <div class="panel" id="selectTime">
+          <span class="active">15</span>
+          <span>30</span>
+          <span>60</span>
+          <span>120</span>
+          <span><i class="fa-solid fa-screwdriver-wrench"></i></span>
+        </div>
+      </section>
+
+      <div class="timer-display">
+        <span>0:15</span>
+      </div>
+
+      <main class="typing-section">
+        <div class="language">
+          <i class="fa-solid fa-earth-americas"></i>english
+        </div>
+        <input type="text" class="inputField" />
+        <div class="words"></div>
+
+        <div class="restart">
+          <i class="fa-solid fa-rotate-right"></i>
+        </div>
+      </main>
+
+      <section class="stats">
+        <div class="stat">
+          <span class="label">WPM</span>
+          <span class="value wpm">0</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">CPM</span>
+          <span class="value cpm">0</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">Accuracy</span>
+          <span class="value accuracy">100%</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">Mistakes</span>
+          <span class="value mistakes">0</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">Raw WPM</span>
+          <span class="value raw-wpm">0</span>
+        </div>
+
+        <div class="stat">
+          <span class="label">Time</span>
+          <span class="value time">15s</span>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-links">
+          <span><i class="fa-solid fa-envelope"></i>contact</span>
+          <span><i class="fa-solid fa-circle-question"></i>support</span>
+          <span><i class="fa-solid fa-code"></i>github</span>
+          <span><i class="fa-brands fa-discord"></i>discord</span>
+          <span><i class="fa-brands fa-twitter"></i>twitter</span>
+          <span><i class="fa-solid fa-file-lines"></i>terms</span>
+          <span><i class="fa-solid fa-shield-halved"></i>security</span>
+          <span><i class="fa-solid fa-lock"></i>privacy</span>
+        </div>
+
+        <div class="version">
+          <span><i class="fa-solid fa-palette"></i>ocean neon</span>
+          <span><i class="fa-solid fa-code-branch"></i>v1.0.0</span>
+        </div>
+      </footer>
+    </div>
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
