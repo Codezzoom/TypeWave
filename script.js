@@ -16,11 +16,11 @@ let currentIdx = 0;
 let totalCharacters = 0;
 let tagMistakes = 0;
 let timerInterval;
-let timiLimit = 15;
+let timiLimit = 5;
+let copyTimeLimit = timiLimit;
 let isTyping = false;
 
 const startTimer = () => {
-  let copyTimeLimit = timiLimit;
   timerInterval = setInterval(() => {
     let mins = Math.floor(copyTimeLimit / 60);
     let secs = copyTimeLimit % 60 > 9 ? copyTimeLimit % 60 : `0${copyTimeLimit % 60}`;
@@ -48,6 +48,11 @@ const getRandomParagraph = () => {
 };
 
 const initTyping = () => {
+  if (copyTimeLimit === 0) {
+    inputField.value = "";
+    inputField.style.display = "none";
+  };
+
   const characters = words.querySelectorAll("span");
   let typedChar = inputField.value.split("")[currentIdx];
   totalCharacters = characters.length;
@@ -111,15 +116,18 @@ selectTime.addEventListener("click", (event) => {
   event.target.classList.add("active");
 });
 
-puncNumbers.addEventListener("click", (event) => {
-  if (event.target.id === "puncNumbers") return;
-  puncNumbers.querySelectorAll(".active").forEach((span) => span.classList.remove("active"));
-  event.target.classList.add("active");
-  category = event.target.innerText;
-  getRandomParagraph();
-});
 
-restart.addEventListener("click", getRandomParagraph);
+restart.addEventListener("click", () => {
+  inputField.value = "";
+  currentIdx = 0;
+  totalCharacters = 0;
+  tagMistakes = 0;
+  copyTimeLimit = timiLimit;
+  isTyping = false;
+  inputField.style.display = "block";
+  getRandomParagraph();
+
+});
 
 getRandomParagraph();
 stats();
