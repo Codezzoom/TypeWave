@@ -16,7 +16,7 @@ let currentIdx = 0;
 let totalCharacters = 0;
 let tagMistakes = 0;
 let timerInterval;
-let timiLimit = 5;
+let timiLimit = 15;
 let copyTimeLimit = timiLimit;
 let isTyping = false;
 
